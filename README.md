@@ -61,7 +61,7 @@ Proyek ini mencakup beberapa tahapan analisis data sebagai berikut:
 
 Dataset yang digunakan dalam proyek ini dapat diakses melalui tautan berikut:
 
-[Employee Attrition Dataset](https://github.com/dicodingacademy/dicoding_dataset/blob/main/employee/employee_data.csv)
+[Employee Attrition Dataset](https://github.com/dicodingacademy/dicoding_dataset/tree/main/employee)
 
 Dataset yang digunakan merupakan dataset karyawan yang berisi berbagai informasi mengenai karakteristik karyawan, seperti:
 
